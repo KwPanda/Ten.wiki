@@ -1,4 +1,4 @@
 Welcome to the Ten wiki!
 This is Home One
-The joke
-The joke1
+
+This version 2
